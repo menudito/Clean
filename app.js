@@ -38,6 +38,9 @@ const App = {
       Views.renderServiceModal(),
     ].join("");
 
+    // ── Hacer AppModel disponible globalmente para controllers ──
+    window.AppModel = AppModel;
+
     // ── Arrancar controladores ──
     Controllers.init();
 
